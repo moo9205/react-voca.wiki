@@ -1,0 +1,1 @@
+[Home](https://github.com/moo9205/react-voca/wiki)
